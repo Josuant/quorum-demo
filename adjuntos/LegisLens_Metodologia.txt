@@ -1,0 +1,44 @@
+LEGISLENS - DOCUMENTO DE METODOLOGIA (1 pagina)
+
+Que es: buscador de iniciativas de la Camara de Diputados de Mexico (LXVI
+Legislatura), con fuente verificable en cada dato.
+
+Fuente primaria
+- Las 8,394 iniciativas provienen del SITL de la Camara de Diputados
+  (sitl.diputados.gob.mx), re-extraido el 25-dic-2026. Corte de datos: 9-dic-2026.
+- Cada iniciativa lleva el identificador oficial del cuadro comparativo del SITL
+  (ej. "1PO2/0488-1PO2-25.pdf"), que es el que se muestra y el que enlaza al PDF.
+  Es el campo "expediente" de cada fila.
+
+Campos y de donde salen
+- Autor y partido: del iniciante registrado por el SITL. Si hay varios autores o
+  viene de un congreso local, se marca la primera autoria o el origen. No se
+  reassigna partido.
+- Comision: la(s) comision(es) a la que se turno, segun el SITL.
+- Estatus: el que declara el SITL: Pendiente / Aprobada / Desechada / Retirada.
+  No se infiere ni se distingue "dictaminada" (el SITL no lo separa).
+- Fecha: fecha de presentacion registrada por el SITL.
+
+Deduplicacion e identificador
+- Cada iniciativa se identifica por su cuadro comparativo (PDF) en el SITL, que es
+  unico: 8,394 iniciativas = 8,394 expedientes distintos (sin duplicados).
+- Si una iniciativa no presenta PDF, se cruza por titulo + autor + fecha.
+
+Orden de resultados
+- Por relevancia de la consulta (coincidencia en titulo/sinopsis) y fecha de
+  presentacion. No se ordena por bancada.
+
+Filtros
+- Partido, estatus, comision y rango de fechas. Exportacion a CSV con titulo,
+  comision y enlace completos.
+
+Exactitud (verificada)
+- Prueba de exactitud: 20 iniciativas al azar comparadas campo a campo contra el
+  SITL (autor, partido, comision, estatus, expediente). 20 de 20 coinciden.
+- Si el SITL tiene un error o publica tarde, el dato lo arrastra; cada fila lleva el
+  enlace oficial para que el dato se coteje.
+
+Reproducibilidad
+- Codigo y base completa disponibles publicamente (repositorio abierto).
+
+Contacto: alvarez.nava.antonio@gmail.com

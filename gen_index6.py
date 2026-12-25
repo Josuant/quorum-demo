@@ -1,6 +1,6 @@
 import json, re, unicodedata, os
 
-INI=json.load(open("/opt/data/quorum-ai/docs/sitl_initiatives_v3.json"))
+INI=json.load(open("/opt/data/quorum-ai/docs/sitl_initiatives_v4.json"))
 def clean(s):
     if not s: return ""
     s=str(s).replace("**","")
@@ -59,8 +59,7 @@ for i in INI:
     for full,sig in sync.items():
         if full in meta_nf: extra+=" "+sig
     out.append({
-        "id":len(out),"n":clean(i.get("numero") or ""),
-        "t":trunc(t,120),"tc":tema,"a":a[:30],"p":part or "?",
+        "id":len(out),"n":clean(i.get("expediente") or ""),"nseq":i.get("numero_sitl") or "","t":trunc(t,120),"tc":tema,"a":a[:30],"p":part or "?",
         "c":com[:45],"s":i.get("status",""),"f":fecha,
         "u":i.get("pdf_url") or i.get("gaceta_url") or "",
         "w":(meta_nf+extra)[:320],"ws":nf(sin,130)})

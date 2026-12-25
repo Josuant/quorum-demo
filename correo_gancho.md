@@ -1,58 +1,47 @@
-# CORREO GANCHO v7 (responde a los bugs de HERRAMIENTA detectados en v6)
+# CORREO GANCHO v8 (base actualizada a 9-dic-2026, renombrado LegisLens)
 Demo: https://josuant.github.io/quorum-demo/
-## Mario (El Financiero) - [v7] Arreglé la demo: ya muestra los 47 de IEPS, orden real y filtro por estatus
+## Mario (El Financiero) - LegisLens — base actualizada a 9-dic-2026, con la Ley de Ingresos 2027 [v8]
 Hola Mario,
 
-gracias por el escrutinio de la demo: tienes razón en cada punto, y ya quedaron
-resueltos. Te los respondo uno a uno contra la versión que está en línea:
+te aviso que actualicé la base, como pediste. Ya no es la del corte de septiembre:
+ahora trae el SITL al 9-dic-2026, con 8,394 iniciativas. Y lo que te importaba es
+está: la Ley de Ingresos de la Federación para el Ejercicio Fiscal 2027, presentada
+por el Ejecutivo el 9-sep-2026, ya está en el buscador. También la discusión de
+octubre-noviembre del Paquete Económico.
 
-1. "Muestra 18 aunque dice 53": ya no. La demo ahora muestra TODOS los resultados
-   de la búsqueda. Con "IEPS" ves los 47 tal cual, sin tope.
-2. "Ordenado por partido, PAN primero": ya no. Los resultados se ordenan por
-   relevancia de la consulta y fecha de presentación, no por bancada. Y puedes
-   aplicar el filtro de estatus: "IEPS + Aprobada" da exactamente 1 (la del
-   Ejecutivo), ahí la confirmas.
-3. "Iniciativa 636 repetida / enlaces": corregí la identificación, cada iniciativa
-   tiene un id único y muestra su expediente real. El enlace lleva al documento.
-4. "No puedo filtrar ni exportar": la demo ahora tiene filtros por partido,
-   estatus y comisión, y un botón para exportar los resultados a CSV.
+Con "Ley de Ingresos" o "Paquete 2027" en la demo ves las iniciativas del periodo que
+te faltaba. Es el mismo buscador: filtros por estatus/partido/comisión y exportación
+a CSV.
 
-Revisa la demo actualizada (arriba). Si te cuadra, ¿cuándo armamos la llamada? A
-cambio, te tengo lista una búsqueda para tu próxima nota fiscal (puedo preparar
-sobre el Paquete 2027 si actualizo la base primero, dime el tema).
+Un dato para tu próxima nota fiscal: de las iniciativas del IEPS que busques, puedes
+filtrar por "Aprobada" para ver cuáles ya pasaron algo. Nota de transparencia (no
+cambió): el SITL solo marca Pendiente, Aprobada, Desechada o Retirada; no distingue
+si ya se dictaminó en comisión.
+
+Revisa la demo actualizada. ¿Cuándo te doy los 15 minutos? Me adelanto: te tengo
+lista una búsqueda gratuita sobre el Paquete 2027 para tu próxima nota.
 
 Saludos,
 
 Antonio Alvarez
 alvarez.nava.antonio@gmail.com
 Demo: https://josuant.github.io/quorum-demo/
-## Tania (Animal) - [v7] La demo lista para que la pruebes: todos los resultados, filtros y CSV
+## Tania (Animal) - LegisLens — base actualizada a 9-dic-2026 para que pruebes [v8]
 Hola Tania,
 
-probaste la demo como una fuente real y tienes toda la razón en lo que encontraste.
-Ya quedó corregido en la versión en línea:
+actualicé la base antes de que agendemos, como te prometí. Ahora trae el SITL al
+9-dic-2026: 8,394 iniciativas (antes 7,157), con el Paquete Económico 2027 y todo
+sep-dic-2026. Ya no es la foto de septiembre.
 
-1. "Muestra 18 aunque cuente más": ya no. Ves todos los resultados de cada
-   búsqueda, sin tope.
-2. "Ordenado por partido (PAN primero), no por relevancia y fecha": corregido.
-   Ahora ordena por relevancia de la consulta y fecha de presentación, no por
-   bancada.
-3. "Iniciativa 636 repetida y enlaces rotos": corregido, cada iniciativa tiene un
-   id único y su expediente real; el enlace va al documento oficial.
-4. "No hay filtros ni exportar": ahora tiene filtros por partido, estatus y
-   comisión, y un botón para bajar los resultados a CSV (te sirve para contar y
-   citar).
-5. "Títulos cortados a media palabra": corregido, ya no se cortan.
-6. Sobre el nombre: tienes razón, Quorum (quorum.us) ya existe en seguimiento
-   legislativo. Lo estoy renombrando antes del lanzamiento comercial; cuéntame si
-   tienes preferencia.
+La demo (arriba) es la misma: buscador interactivo, filtros por partido/estatus/
+comisión y botón para exportar a CSV. Puedes bajar los resultados y contarlos tú
+misma — verás que cada búsqueda muestra TODOS los resultados, no un tope.
 
-Lo que te hacía decir "no he visto esto" (ficha con línea de tiempo, CSV, copiar la
-cita con su enlace) lo tengo en el roadmap: el CSV ya está; la ficha y el botón de
-cita van en la próxima iteración.
+Sobre el nombre: ya no es "Quorum". Lo renombré a LegisLens precisamente porque
+quorum.us ya existe y no quiero que un colega piense que es lo mismo. 
 
-¿Agendamos para la segunda semana de enero? Si sí, corro la actualización del SITL
-antes para que pruebes con datos frescos.
+Para la llamada de la segunda semana de enero, dime un tema y te dejo preparada una
+búsqueda de muestra (y corro la actualización fresca ese día si quieres datos al día).
 
 Saludos,
 

@@ -74,12 +74,16 @@ Metodología: los resultados se ordenan por relevancia de la consulta y fecha de
 Contacto: alvarez.nava.antonio@gmail.com
 </div>
 </div>
-<script src="datos.js?v=legislens9"></script>
+<script src="datos.js?v=legislens10"></script>
 <script>
 var DATOS=window.DATOS||[];
 var lisT=[];
 var PARTIDOS={},COMIS={};
 var bad=new Map([["Aprobada","st-ok"],["Pendiente","st-w"],["Retirada","st-x"],["Desechada","st-x"]]);
+// colores por partido (para ver de un vistazo quien propone)
+var PARTYCOL={MORENA:"#b13e3e",PAN:"#1f5fa8",PRI:"#2e7d32",PVEM:"#2e8b57",MC:"#e0762a",
+              PT:"#7b1fa2",Ejecutivo:"#5c6bc0",Senadores:"#8d6e63",Congresos:"#546e7a",
+              "Congresos Locales":"#546e7a","Diversos Grupos":"#78909c",s:"#607d8b",default:"#455a64"};
 
 function norm(s){return(String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase())}
 function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
@@ -88,7 +92,7 @@ function init(){
   document.getElementById('tot').textContent=DATOS.length.toLocaleString('es-MX');
   // llenar filtros
   var ps={},cs={};
-  DATOS.forEach(function(r){ps[r.p]=1; if(r.c)cs[r.c]=1;});
+  DATOS.forEach(function(r){if(r.p&&r.p!=='?'&&r.p!=='LICENCIA')ps[r.p]=1; if(r.c)cs[r.c]=1;});
   var fp=document.getElementById('fPartido');
   Object.keys(ps).sort().forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=k;fp.appendChild(o);});
   var fc=document.getElementById('fCom');
@@ -166,11 +170,15 @@ function src(){
   res.innerHTML=hits.map(cardHtml).join('');
 }
 
+function pc(partido){
+  var c=PARTYCOL[partido]; return c||PARTYCOL.default;
+}
 function cardHtml(r){
   var cls=bad.get(r.s)||"st-w";
   var u=r.u||"#";
-  return '<div class="card"><div class="card-top"><span class="badge">'+esc(r.p)+'</span><span class="date">'+esc(r.f)+'</span></div>'+
-    '<div class="title">'+esc(r.t)+'</div>'+
+  var col=pc(r.p);
+  return '<div class="card"><div class="card-top"><span class="badge" style="background:'+col+'">'+esc(r.p)+'</span><span class="date">'+esc(r.f)+'</span></div>'+
+    '<div class="title">'+(r.tc?esc(r.tc):esc(r.t))+'</div>'+
     (r.ts?'<div class="sin">'+esc(r.ts)+'</div>':'')+
     '<div class="meta"><span>'+esc(r.a)+'</span><span>'+esc(r.c)+'</span></div>'+
     '<div class="meta"><span class="status '+cls+'">'+esc(r.s)+'</span><span>exp. '+esc(r.n)+'</span></div>'+

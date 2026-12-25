@@ -68,8 +68,18 @@ for i in INI:
         if name.lower().replace(" ","") in tc_norm.replace(" ","") and sig not in extra:
             extra+=" "+sig
     # FIX: siglas PRIMERO para que nunca se corten (el trim a 320 los perdiva si iban al final)
+    # SEPARAR partido vs origen: solo los 6 partidos son 'p'; Senador/Ejecutivo/Congreso Local/
+    # Diversos Grupos y vacio van a 'or' (origen), con p vacio.
+    PARTYS={"MORENA","PAN","PRI","PVEM","PT","MC"}
+    ORIGEN={"Senadores":"Senador","Ejecutivo":"Ejecutivo","Congresos Locales":"Congreso Local",
+            "Diversos Grupos":"Diversos Grupos","":"Origen no partidista"}
+    if part in PARTYS:
+        p_real=part; or_real=""
+    else:
+        p_real=""; or_real=ORIGEN.get(part,"")
     out.append({
-        "id":len(out),"n":clean(i.get("expediente") or ""),"nseq":i.get("numero_sitl") or "","t":trunc(t,120),"tc":tema,"a":a[:30],"p":part or "?",
+        "id":len(out),"n":clean(i.get("expediente") or ""),"nseq":i.get("numero_sitl") or "","t":trunc(t,120),"tc":tema,"a":a[:30],"p":p_real,
+        "or":or_real,
         "c":com[:45],"s":i.get("status",""),"f":fecha,
         "u":i.get("pdf_url") or i.get("gaceta_url") or "",
         "w":(extra.strip()+" "+meta_nf)[:340],"ws":nf(sin,130)})

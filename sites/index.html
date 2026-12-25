@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LegisLens — investiga el Congreso con datos verificables</title>
+<title>RastroMX — investiga el Congreso con datos verificables</title>
 <style>
 :root{--violet:#7c5cfc;--dark:#12121a;--card:#1c1c28;--muted:#a0a0b5;}
 *{box-sizing:border-box;margin:0;padding:0;}
@@ -41,7 +41,7 @@ h1 span{color:var(--violet);}
 </head>
 <body>
 <div class="wrap">
-<h1>Legis<span>Lens</span></h1>
+<h1>Rastro<span>MX</span></h1>
 <div class="sub">Investiga el Congreso con datos verificables · 8,394 iniciativas de la Cámara de Diputados (LXVI) + PDF oficial</div>
 <div class="badges">
 <div class="big-badge"><b id="tot">Cargando…</b>Iniciativas</div>
@@ -74,7 +74,7 @@ Metodología: los resultados se ordenan por relevancia de la consulta y fecha de
 Contacto: alvarez.nava.antonio@gmail.com
 </div>
 </div>
-<script src="datos.js?v=legislens11"></script>
+<script src="datos.js?v=rmx12"></script>
 <script>
 var DATOS=window.DATOS||[];
 var lisT=[];
@@ -192,7 +192,7 @@ function exportCSV(){
   lisT.forEach(function(r){rows.push([r.n,'"'+String(r.t).replace(/"/g,'""')+'"',r.p,r.a,r.f,r.c,r.s,corte,r.u]);});
   var csv=rows.map(function(r){return r.join(",")}).join("\n");
   var b=new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"});
-  var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="legislens_resultados.csv";a.click();
+  var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="rastromx_resultados.csv";a.click();
 }
 document.getElementById('q').addEventListener('input',src);
 init();

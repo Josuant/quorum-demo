@@ -1,4 +1,4 @@
-LEGISLENS - DOCUMENTO DE METODOLOGIA (1 pagina)
+Rastromx - DOCUMENTO DE METODOLOGIA (1 pagina)
 
 Que es: buscador de iniciativas de la Camara de Diputados de Mexico (LXVI
 Legislatura), con fuente verificable en cada dato.

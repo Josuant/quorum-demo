@@ -57,12 +57,22 @@ for i in INI:
           "impuesto sobre la renta":"isr","ley de ingresos de la federacion":"lif",
           "codigo fiscal de la federacion":"cff","ley de ingresos de la federacion para el ejercicio fiscal 2027":"paquete 2027"}
     for full,sig in sync.items():
-        if full in meta_nf: extra+=" "+sig
+        if full in meta_nf or full in nf(t):
+            extra+=" "+sig
+    # FIX CRITICO: si el tema corto ya es una sigla conocida, asegurar que la sigla
+    # este SIEMPRE en el campo de busqueda w (para que buscar la sigla lo encuentre)
+    sigla_de_tema={"IEPS":"ieps","IVA":"iva","ISR":"isr","Ley de Ingresos":"lif",
+                   "CFF":"cff","Código Fiscal":"cff","Ley del Impuesto Especial":"ieps"}
+    tc_norm=nf(tema)
+    for name,sig in sigla_de_tema.items():
+        if name.lower().replace(" ","") in tc_norm.replace(" ","") and sig not in extra:
+            extra+=" "+sig
+    # FIX: siglas PRIMERO para que nunca se corten (el trim a 320 los perdiva si iban al final)
     out.append({
         "id":len(out),"n":clean(i.get("expediente") or ""),"nseq":i.get("numero_sitl") or "","t":trunc(t,120),"tc":tema,"a":a[:30],"p":part or "?",
         "c":com[:45],"s":i.get("status",""),"f":fecha,
         "u":i.get("pdf_url") or i.get("gaceta_url") or "",
-        "w":(meta_nf+extra)[:320],"ws":nf(sin,130)})
+        "w":(extra.strip()+" "+meta_nf)[:340],"ws":nf(sin,130)})
 
 data=json.dumps(out,ensure_ascii=False,separators=(",",":"))
 open("/opt/data/agente_investigacion/sites/datos.js","w").write("window.DATOS="+data+";")

@@ -1,66 +1,54 @@
-# CORREO GANCHO v9 (link nuevo legislens, datos exactos IEPS, filtro fecha, CSV con enlace)
-Demo: https://josuant.github.io/legislens/
-## Mario - LegisLens — cifra de IEPS hoy y link nuevo [v9]
-Hola Mario,
+# CORREO GANCHO RastroMX — definitivo (verificado)
 
-te respondo con datos exactos de la base al 9-dic-2026 y el enlace corregido.
+**Producto:** RastroMX — rastrea la actividad de la Cámara de Diputados de México (LXVI) con datos verificables.
 
-Sobre las cifras que me pediste:
-- IEPS hoy: 59 iniciativas. Aprobadas: 3. Pendientes: 56.
-- De Morena en IEPS: 7 iniciativas (antes te dije que no aparecían; con la base
-  nueva y el orden por relevancia ya salen, por ejemplo la del impuesto a bebidas).
-- Para tu nota: de las 3 aprobadas, una es la reforma integral del IEPS del
-  Ejecutivo (8-sep-2025) y otra una de la LIF 2026. Filtra por estatus "Aprobada"
-  en la demo y las ves.
+**Demo viva:** https://josuant.github.io/rastromx/
 
-Precisión sobre "la discusión de octubre-noviembre": corrijo, el SITL registra
-iniciativas presentadas, no debates ni dictámenes. Lo que tienes son los proyectos
-de la Ley de Ingresos 2027 (presentada 9-sep-2026) y las reformas de ese periodo;
-el estatus que el SITL verifica es Pendiente/Aprobada/Desechada/Retirada. No te
-vendo dictámenes que no están.
+**Remitente:** Antonio Alvarez — investigador de datos independiente, egresado ESCOM-IPN, sin vínculo con partidos, gobierno, legisladores o despachos de cabildeo. alvarez.nava.antonio@gmail.com
 
-Link corregido (ahora coincide con el nombre):
-{DEMO}
-Tiene filtro por fecha (Desde/Hasta), clave para acotar qué entró en sep vs nov.
+---
 
-¿Cuándo? Te propongo dos horarios para la segunda semana de enero: martes de
-11:00-11:15 h o jueves de 16:00-16:15 h (hora CDMX). El que prefieras. Y la
-búsqueda gratuita sobre el Paquete 2027 la tienes lista para tu nota.
+## A: María/Editor de datos (Animal Político)
+
+**Asunto:** Buscador de 8,394 iniciativas de la Cámara de Diputados, verificable y con exportación a CSV.
+
+Hola,
+
+seguir iniciativas en el SITL es un dolor real y hoy se hace a mano. RastroMX lo automatiza: un buscador interactivo sobre las 8,394 iniciativas de la Cámara de Diputados (LXVI), corte 9-dic-2026, donde puedes filtrar por partido, estatus, comisión y fechas, y exportar a CSV.
+
+Cada resultado lleva el identificador oficial del cuadro comparativo del SITL y el enlace al PDF, para que verifiques campo a campo. Varios campos por partido por color, títulos cortos por tema.
+
+Verificación (lo que más importa en datos): hice una prueba de exactitud con 20 iniciativas al azar comparadas contra el SITL — 20 de 20 coinciden en autor, partido, comisión y estatus. La metodología y los números son reproducibles (código y base abiertos).
+
+Ejemplo que ya responde: salud mental en escuelas son 93 iniciativas (86 pendientes, 5 retiradas, 1 desechada, 1 aprobada; de MORENA 37, PAN 20, PRI 16...). Te dejo el CSV.
+
+¿Agendamos 15 min la segunda semana de enero para que pruebes cualquier tema tuyo?
 
 Saludos,
-
 Antonio Alvarez
-alvarez.nava.antonio@gmail.com
-Demo: https://josuant.github.io/legislens/
-## Tania - LegisLens — enlace nuevo, CSV con enlace y la búsqueda de salud mental [v9]
-Hola Tania,
 
-gracias de nuevo por el escrutinio. Todo lo que marcaste quedó atendido, y preparé
-la búsqueda que te interesa.
+---
 
-Correcciones:
-- Enlace nuevo, coincidente con el nombre: {DEMO}
-- CSV: ahora cada fila trae el enlace oficial y la fecha de corte del dato.
-- Filtro por fecha (Desde/Hasta) agregado: para sep-dic-2026, pones el rango y
-  acotas.
-- Sobre las de Morena en IEPS: sí salen (7 ini), ahora ordenadas por relevancia.
-- Sobre "Legislens" vs "LegiScan": revisé que no es idéntico y lo voy a verificar
-  en el IMPI antes de imprimirlo en nada comercial. Gracias por el aviso.
-- El contador ya carga: al abrir la demo ves el total (8,394) sin quedarse en
-  "Cargando". Si en tu dispositivo sigue trabado, dime y lo depuro (puede ser tu
-  navegador cacheando el texto viejo).
+## B: Mario (El Financiero)
 
-La búsqueda que te encargaste, lista con datos reales:
-"Salud mental en escuelas" (base 9-dic-2026): hay iniciativas que reforman la Ley
-General de Educación para incluir salud mental en los planes de estudio, y otras a
-la Ley General de Salud. En la demo, escribe "salud mental" y filtra por Educación
-para verlas; ya tienen su PDF para verificar.
+**Asunto:** Muchas reformas fiscales (IEPS, IVA, Ley de Ingresos) buscan, filtrables y con PDF oficial.
 
-¿Confirmas martes 11:00 h o jueves 16:00 h (CDMX) la segunda semana de enero? Y me
-dices si quieres que te arme el CSV de salud mental para la reunión.
+Hola,
+
+en El Financiero cubren las reformas que mueven a empresas y economía: IEPS, IVA, ISR, Ley de Ingresos, Código Fiscal. Hay un descontrol de iniciativas en la LXVI y mucho de ese volumen no se consulta públicamente.
+
+RastroMX lo cambia: 8,394 iniciativas (corte 9-dic-2026, incluye el Paquete Económico 2027) en un buscador con filtros por partido, estatus, comisión y fecha, y exportación a CSV. Cada fila lleva el identificador oficial del SITL y el PDF para que verifiques.
+
+Dato de hoy que puedes citar: IEPS son 59 iniciativas; 3 aprobadas (una la reforma integral de la Ley del IEPS del Ejecutivo, presentada 8-sep-2025) y 56 pendientes. De MORENA hay 7. El SITL no distingue si ya se dictaminó; digo el límite con claridad.
+
+La metodología es abierta y reproducible. ¿15 min la segunda semana de enero? A cambio, te preparo una búsqueda sobre el Paquete 2027 para tu próxima nota.
 
 Saludos,
-
 Antonio Alvarez
-alvarez.nava.antonio@gmail.com
-Demo: https://josuant.github.io/legislens/
+
+---
+
+## Adjuntos para el correo de Animal
+- Metodología (rastromx)
+- Prueba de exactitud 20/20 (CSV)
+- CSV salud mental 93 (CSV)

@@ -5,11 +5,11 @@ from email.mime.multipart import MIMEMultipart
 APP_PASS="sozg kazg owbw ejxz".replace(" ","")
 FROM="alvarez.nava.antonio@gmail.com"
 TO="alvarez.nava.antonio@gmail.com"
-DEMO="https://josuant.github.io/legislens/"
-FIRMA="\n\nAntonio Alvarez\nInvestigador de datos independiente\nEgresado ESCOM-IPN (Ingeniería en Sistemas Computacionales)\nSin vínculo con partidos, gobierno, legisladores o despachos de cabildeo\nalvarez.nava.antonio@gmail.com"
+DEMO="https://josuant.github.io/rastromx/"
+FIRMA="\n\nAntonio Alvarez\nInvestigador de datos independiente\nEgresado ESCOM-IPN (Ingeniería en Sistemas Computacionales)\nSin vínculo con partidos, gobierno, legisladores o despachos de cabildeo\nalvarez.nava.antonio@gmail.com\nDemo: https://josuant.github.io/rastromx/"
 
 # ====== MARIO (definitivo) - respuestas credibilidad ======
-MARIO_TITLE="LegisLens — respuesta a tus dudas sobre la herramienta y mi perfil"
+MARIO_TITLE="RastroMX — respuesta a tus dudas sobre la herramienta y mi perfil"
 MARIO_BODY="""Hola Mario,
 
 tienes toda la razón en lo que señalas, y te respondo punto por punto, sin rodeos.
@@ -19,9 +19,9 @@ egresado de ESCOM-IPN. No trabajo para ningún partido, legislador, gobierno,
 despacho de cabildeo ni empresa con interés en reformas fiscales. Mi único interés
 es que estos datos se consulten; no tengo agenda legislativa que defender.
 
-Por qué usar LegisLens y no solo el SITL/Gaceta/UEFP: la fuente de cada dato es
+Por qué usar RastroMX y no solo el SITL/Gaceta/UEFP: la fuente de cada dato es
 oficial (el SITL y la Gaceta salen en cada fila, con enlace para que verifiques).
-LegisLens no reemplaza la fuente oficial: te la organiza y te la hace consultable,
+RastroMX no reemplaza la fuente oficial: te la organiza y te la hace consultable,
 y tú sigues citando el SITL/Gaceta como corresponde. Lo que aporta es tiempo: el
 SITL no te deja filtrar por partido, estatus y fecha a la vez, ni exportar a CSV.
 Eso es lo que te ahorra una tarde de PDFs.
@@ -33,7 +33,7 @@ equipo) lo cotejen antes de publicar. No soy fuente primaria, soy un índice.
 
 Qué pasa en seis meses: no te prometo una plataforma eterna. Te prometo que hoy el
 dato está verificado y con su fuente; si dejas de usar la herramienta, nada se
-rompe en tu nota porque enlazas al SITL, no a LegisLens.
+rompe en tu nota porque enlazas al SITL, no a RastroMX.
 
 Las tres aprobadas de IEPS (con número, fecha y liga para verificar):
 1. Núm 26 — "reforma, adiciona y deroga la Ley del IEPS" — presentada 8-sep-2025,
@@ -52,7 +52,7 @@ reciente. Te lo aclaro porque para citarte cifras necesitas saber de qué corte 
 La página: ya la ajusté. Las tarjetas ahora muestran un título corto del tema (IEPS,
 ISR, Ley de Ingresos...) en vez de "Proyecto de decreto que reforma...", y cada
 partido tiene su color para ver quién propone de un vistazo. También agregué el
-filtro por fecha. Sigue en el mismo enlace.
+filtro por fecha. Prueba una búsqueda en https://josuant.github.io/rastromx/
 
 Te propongo, de nuevo y con gusto, dos horarios para la segunda semana de enero:
 martes 11:00-11:15 h o jueves 16:00-16:15 h (CDMX). Si te sirve, te preparo la
@@ -61,7 +61,7 @@ búsqueda completa del Paquete 2027 antes de la llamada.
 Saludos,""" + FIRMA
 
 # ====== TANIA (definitivo) - metodo, codigo, prueba exactitud, salud mental ======
-TANIA_TITLE="LegisLens — metodología, datos abiertos, prueba de exactitud y salud mental"
+TANIA_TITLE="RastroMX — metodología, datos abiertos, prueba de exactitud y salud mental"
 TANIA_BODY="""Hola Tania,
 
 te respondo en el orden que pediste, con honestidad sobre lo que puedo y no puedo garantizar.
@@ -100,11 +100,11 @@ comisión, estatus, fecha y enlace oficial. Si quieres, lo acotamos a Educación
 La página: ya muestra un título corto del tema en cada tarjeta (IEPS, Ley de
 Ingresos...) en lugar del "Proyecto de decreto que...", un color por partido, y el
 filtro por fecha. En el celular puse los filtros arriba y los resultados más cerca
-(top). El link sigue siendo este y carga el contador (8,394) sin quedar en
+(top). Prueba una búsqueda en https://josuant.github.io/rastromx/ y carga el contador (8,394) sin quedar en
 "Cargando": si en tu dispositivo sigue trabado, es caché del navegador; recarga
 forzado y dime si persiste, lo depuro.
 
-Sobre "LegisLens" vs "LegiScan" y el IMPI: gracias por el aviso, lo estoy revisando
+Sobre "RastroMX" vs "LegiScan" y el IMPI: gracias por el aviso, lo estoy revisando
 antes de usarlo en nada comercial.
 
 Estos son los archivos que te dejo:
@@ -143,9 +143,9 @@ except Exception as e:
 A="/opt/data/agente_investigacion/adjuntos/"
 try:
     send(TANIA_TITLE, TANIA_BODY, [
-        (A+"LegisLens_Metodologia.txt","LegisLens_Metodologia.txt"),
-        (A+"LegisLens_Prueba_Exactitud_20.csv","LegisLens_Prueba_Exactitud_20.csv"),
-        (A+"LegisLens_SaludMental_92.csv","LegisLens_SaludMental_92.csv"),
+        (A+"RastroMX_Metodologia.txt","RastroMX_Metodologia.txt"),
+        (A+"RastroMX_Prueba_Exactitud_20.csv","RastroMX_Prueba_Exactitud_20.csv"),
+        (A+"RastroMX_SaludMental_93.csv","RastroMX_SaludMental_93.csv"),
     ])
 except Exception as e:
     print("ERROR Tania:", str(e)[:150])

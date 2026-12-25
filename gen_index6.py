@@ -102,6 +102,7 @@ for i in INI:
         "t":trunc(t,120),"tc":tema,"a":a[:40],"p":pr,"or":origen,
         "c":com[:50],"s":i.get("status",""),"f":fecha,
         "u":i.get("pdf_url") or i.get("gaceta_url") or "",
+        "ga":clean(i.get("gaceta_url") or ""),
         "w":(extra.strip()+" "+meta_nf)[:340],"ws":nf(sin,140)})
 
 data=json.dumps(out,ensure_ascii=False,separators=(",",":"))

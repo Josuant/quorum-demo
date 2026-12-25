@@ -31,7 +31,7 @@ con la votación — con la fuente para verificar.
 | Dato | Volumen |
 |---|---|
 | Iniciativas SITL (2024-2026) | 7,157 |
-| Perfiles de legisladores | 500 (Diputados) + 131 (Senado) |
+| Perfiles de legisladores | 500 (Diputados de Cámara Baja, LXVI) |
 | Votaciones scoreadas sesión↔iniciativa | 416 |
 | Alcance temático: salud mental (160), feminicidio (64), agua (314), IA (157) | |
 | Cobertura de partidos | MORENA 2,380 · PAN 1,258 · PRI 918 · PVEM 872 · MC 821 · PT 463 |

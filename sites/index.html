@@ -8,92 +8,169 @@
 :root{--violet:#7c5cfc;--dark:#12121a;--card:#1c1c28;--muted:#a0a0b5;}
 *{box-sizing:border-box;margin:0;padding:0;}
 body{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--dark);color:#eaeaf2;line-height:1.5;}
-.wrap{max-width:1000px;margin:0 auto;padding:36px 20px;}
-h1{text-align:center;font-size:1.9rem;font-weight:800;margin-bottom:6px;}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 18px;}
+h1{text-align:center;font-size:1.8rem;font-weight:800;margin-bottom:4px;}
 h1 span{color:var(--violet);}
-.sub{text-align:center;color:var(--muted);margin-bottom:22px;font-size:.98rem;}
-.searchbar{background:var(--card);border:1px solid #2f2f45;border-radius:12px;padding:4px 16px;display:flex;align-items:center;gap:10px;}
-.searchbar input{background:transparent;border:none;outline:none;color:#fff;font-size:1.05rem;padding:13px 0;width:100%;}
+.sub{text-align:center;color:var(--muted);margin-bottom:18px;font-size:.95rem;}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:16px;}
+.big-badge{background:var(--card);border:1px solid #2a2a3a;border-radius:10px;padding:10px 16px;font-weight:700;font-size:.85rem;}
+.big-badge b{color:var(--violet);font-size:1.1rem;display:block;}
+.searchbar{background:var(--card);border:1px solid #2f2f45;border-radius:11px;padding:3px 15px;display:flex;align-items:center;gap:9px;}
+.searchbar input{background:transparent;border:none;outline:none;color:#fff;font-size:1.02rem;padding:12px 0;width:100%;}
 .searchbar .ico{color:var(--muted);}
-.hint{margin-top:8px;color:var(--muted);font-size:.8rem;text-align:center;}
-.stats{margin:14px 0 0;font-size:.8rem;color:var(--muted);text-align:center;}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:16px;}
-.card{background:var(--card);border:1px solid #2a2a3a;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:7px;}
-.card-top{display:flex;justify-content:space-between;align-items:center;}
-.badge{background:var(--violet);color:#fff;padding:2px 9px;border-radius:20px;font-size:.7rem;font-weight:700;}
-.date{color:var(--muted);font-size:.78rem;}
-.title{font-weight:600;font-size:.92rem;line-height:1.3;}
-.meta{color:var(--muted);font-size:.8rem;}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center;}
+.filters select,.filters button{background:var(--card);border:1px solid #2f2f45;color:#eaeaf2;border-radius:8px;padding:7px 11px;font-size:.8rem;cursor:pointer;}
+.filters label{color:var(--muted);font-size:.8rem;}
+.toolbar{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px;flex-wrap:wrap;}
+.stats{font-size:.8rem;color:var(--muted);}
+.csvbtn{background:var(--violet);color:#fff;border:none;border-radius:8px;padding:8px 14px;font-size:.8rem;font-weight:700;cursor:pointer;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:13px;margin-top:14px;}
+.card{background:var(--card);border:1px solid #2a2a3a;border-radius:12px;padding:13px;display:flex;flex-direction:column;gap:6px;}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;}
+.badge{background:var(--violet);color:#fff;padding:2px 9px;border-radius:20px;font-size:.7rem;font-weight:700;white-space:nowrap;}
+.date{color:var(--muted);font-size:.76rem;white-space:nowrap;}
+.title{font-weight:600;font-size:.9rem;line-height:1.3;}
+.sin{color:#cfcfdd;font-size:.8rem;}
+.meta{color:var(--muted);font-size:.78rem;display:flex;justify-content:space-between;gap:8px;}
 .status{font-weight:700;}
 .st-ok{color:#4ade80;}.st-x{color:#f87171;}.st-w{color:#fbbf24;}
-.footer-line{color:var(--violet);font-size:.78rem;margin-top:auto;text-decoration:none;font-weight:600;}
-.empty{color:var(--muted);text-align:center;margin:40px 0;font-size:1rem;}
-.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0 4px;}
-.big-badge{background:var(--card);border:1px solid #2a2a3a;border-radius:10px;padding:12px 18px;font-weight:700;font-size:.9rem;}
-.big-badge b{color:var(--violet);font-size:1.2rem;display:block;}
-.foot{margin-top:26px;border-top:1px solid #2a2a3a;padding-top:16px;color:var(--muted);font-size:.82rem;text-align:center;line-height:1.6;}
+.footer-line{color:var(--violet);font-size:.78rem;margin-top:auto;text-decoration:none;font-weight:600;display:block;}
+.empty{color:var(--muted);text-align:center;margin:30px 0;}
+.foot{margin-top:24px;border-top:1px solid #2a2a3a;padding-top:14px;color:var(--muted);font-size:.8rem;text-align:center;line-height:1.6;}
 </style>
 </head>
 <body>
 <div class="wrap">
 <h1>Quórum <span>Research Agent</span></h1>
-<div class="sub">Busca en las 7,157 iniciativas de la LXVI Legislatura · datos verificables + PDF oficial</div>
+<div class="sub">Busca en las 7,157 iniciativas de la Cámara de Diputados (LXVI) · datos verificables + PDF oficial</div>
 <div class="badges">
 <div class="big-badge"><b id="tot">Cargando…</b>Iniciativas</div>
 <div class="big-badge"><b>500</b>Diputados</div>
 <div class="big-badge"><b>Multi-partido</b></div>
 <div class="big-badge"><b>&lt;1 seg</b>por búsqueda</div>
 </div>
-<div class="searchbar"><span class="ico">🔍</span><input id="q" type="text" placeholder="Ej: feminicidio, IEPS, salud mental, Ley de Ingresos…" autofocus></div>
-<div class="hint">Escribe un tema, un diputado o un partido. Cada tarjeta enlaza al PDF original del SITL.</div>
-<div class="stats" id="stats"></div>
-<div class="grid" id="res"><div id="loadmsg" class="empty">Cargando 7,157 iniciativas…</div></div>
-<div class="empty" id="empty" style="display:none">Sin resultados para esa búsqueda. Prueba con otro término.</div>
+<div class="searchbar"><span class="ico">🔍</span><input id="q" type="text" placeholder="Ej: IEPS, feminicidio, salud mental, Ley de Ingresos, un nombre…" autofocus></div>
+<div class="filters">
+  <label>Partido:</label>
+  <select id="fPartido"><option value="">Todos</option></select>
+  <label>Estatus:</label>
+  <select id="fStatus"><option value="">Todos</option><option>Aprobada</option><option>Pendiente</option><option>Desechada</option><option>Retirada</option></select>
+  <label>Comisión:</label>
+  <select id="fCom"><option value="">Todas</option></select>
+</div>
+<div class="toolbar">
+  <div class="stats" id="stats"></div>
+  <button class="csvbtn" id="csvBtn" onclick="exportCSV()">⬇ Exportar CSV</button>
+</div>
+<div class="grid" id="res"><div class="empty">Cargando 7,157 iniciativas…</div></div>
+<div class="empty" id="empty" style="display:none">Sin resultados. Ajusta la búsqueda o los filtros.</div>
 <div class="foot">
 Datos del SITL (Cámara de Diputados, LXVI), 2024–2026, corte 2-sep-2026. Cada resultado enlaza al PDF oficial para verificación.
-  Metodología: ingesta automatizada del SITL. Es una herramienta de búsqueda: tú decides qué se publica. ·
-  Contacto: alvarez.nava.antonio@gmail.com
+Metodología: los resultados se ordenan por relevancia de la consulta y fecha de presentación. Sin texto generado: tú decides qué se publica. ·
+Contacto: alvarez.nava.antonio@gmail.com
 </div>
 </div>
-<script src="datos.js?v=20261225"></script>
+<script src="datos.js?v=20261225v7"></script>
 <script>
 var DATOS=window.DATOS||[];
-document.getElementById('tot').textContent=DATOS.length.toLocaleString('es-MX');
+var lisT=[];
+var PARTIDOS={},COMIS={};
 var bad=new Map([["Aprobada","st-ok"],["Pendiente","st-w"],["Retirada","st-x"],["Desechada","st-x"]]);
+
 function norm(s){return(String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase())}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+
+function init(){
+  document.getElementById('tot').textContent=DATOS.length.toLocaleString('es-MX');
+  // llenar filtros
+  var ps={},cs={};
+  DATOS.forEach(function(r){ps[r.p]=1; if(r.c)cs[r.c]=1;});
+  var fp=document.getElementById('fPartido');
+  Object.keys(ps).sort().forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=k;fp.appendChild(o);});
+  var fc=document.getElementById('fCom');
+  Object.keys(cs).sort().slice(0,40).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=k;fc.appendChild(o);});
+  src();
+}
+
+function getFilters(){
+  return {p:document.getElementById('fPartido').value,
+          s:document.getElementById('fStatus').value,
+          c:document.getElementById('fCom').value};
+}
+document.querySelectorAll('.filters select').forEach(function(sl){sl.addEventListener('change',src);});
+
+function score(r,terms){
+  var w=norm(r.w||""), ws=norm(r.ws||"");
+  var sc=0;
+  terms.forEach(function(t){
+    if(w.indexOf(t)>=0) sc+=3;
+    if(ws.indexOf(t)>=0) sc+=1;
+  });
+  // relevancia + fecha (recientes primero) vía id correlativo no garantizado; usar fecha string
+  var f=(r.f||"");
+  var y=+f.slice(0,4)||0, mo=+f.slice(5,7)||0, d=+f.slice(8,10)||0;
+  var fechascore=(y-2024)*365+(mo-1)*30+d; // mas reciente = mas alto
+  sc+=fechascore*0.001;
+  return sc;
+}
+
 function src(){
   var q=norm(document.getElementById('q').value).trim();
-  var res=document.getElementById('res');var emp=document.getElementById('empty');
+  var f=getFilters();
+  var res=document.getElementById('res'),emp=document.getElementById('empty');
   var stats=document.getElementById('stats');
-  if(q.length<3){
-    // cad: mostrar el total y las primeras iniciativas con movimiento (Aprobada primero, luego recientes)
-    var mov=DATOS.filter(function(r){return r.s==='Aprobada'}).slice(0,6);
-    var rec=DATOS.slice().sort(function(a,b){return b.f<a.f?-1:b.f>a.f?1:0}).slice(0,12);
-    var init=mov.concat(rec).filter(function(v,i,a){return a.indexOf(v)===i}).slice(0,18);
-    stats.textContent=" Muestra inicial: "+init.length+" de "+DATOS.length.toLocaleString('es-MX')+" (escribe para buscar)";
-    emp.style.display="none";
-    res.innerHTML=init.map(cardHtml).join('');
-    return;
+  var terms=q.length>=2?q.split(/\s+/):[];
+  var hits;
+  if(terms.length){
+    hits=DATOS.filter(function(r){
+      var w=norm(r.w||""),ws=norm(r.ws||"");
+      var ok=terms.every(function(t){return w.indexOf(t)>=0 || ws.indexOf(t)>=0});
+      if(!ok)return false;
+      if(f.p&&r.p!==f.p)return false;
+      if(f.s&&r.s!==f.s)return false;
+      if(f.c&&r.c!==f.c)return false;
+      return true;
+    });
+    hits.sort(function(a,b){return score(b,terms)-score(a,terms)});
+  } else {
+    // sin busqueda: filtros aplicados, orden por fecha desc
+    hits=DATOS.filter(function(r){
+      if(f.p&&r.p!==f.p)return false;
+      if(f.s&&r.s!==f.s)return false;
+      if(f.c&&r.c!==f.c)return false;
+      return true;
+    }).sort(function(a,b){return (b.f||"")<(a.f||"")?-1:(b.f||"")>(a.f||"")?1:0});
+    hits=hits.slice(0,60);
   }
-  var terms=q.split(/\s+/);
-  var hits=DATOS.filter(function(r){
-    var w=norm(r.w||"");
-    return terms.every(function(t){return w.indexOf(t)>=0});
-  });
-  stats.textContent=" "+hits.length+" resultado"+(hits.length!=1?"s":"")+" de "+DATOS.length.toLocaleString('es-MX');
+  lisT=hits;
+  stats.textContent=(terms.length?" "+hits.length+" resultado"+(hits.length!=1?"s":"")+" de "+DATOS.length.toLocaleString('es-MX')+" · ordenado por relevancia y fecha":
+    " Muestra de "+hits.length+" (aplica filtros o escribe para buscar) · ordenado por fecha");
   if(!hits.length){res.innerHTML="";emp.style.display="block";return;}
   emp.style.display="none";
-  res.innerHTML=hits.slice(0,18).map(cardHtml).join('');
+  res.innerHTML=hits.map(cardHtml).join('');
 }
+
 function cardHtml(r){
   var cls=bad.get(r.s)||"st-w";
+  var u=r.u||"#";
   return '<div class="card"><div class="card-top"><span class="badge">'+esc(r.p)+'</span><span class="date">'+esc(r.f)+'</span></div>'+
-    '<div class="title">'+esc(r.t)+'</div><div class="meta">'+esc(r.a)+' &middot; '+esc(r.c)+' &middot; <span class="status '+cls+'">'+esc(r.s)+'</span></div>'+
-    '<a class="footer-line" href="'+esc(r.u)+'" target="_blank">Iniciativa '+esc(r.n)+' &rarr;</a></div>';
+    '<div class="title">'+esc(r.t)+'</div>'+
+    (r.ts?'<div class="sin">'+esc(r.ts)+'</div>':'')+
+    '<div class="meta"><span>'+esc(r.a)+'</span><span>'+esc(r.c)+'</span></div>'+
+    '<div class="meta"><span class="status '+cls+'">'+esc(r.s)+'</span><span>exp. '+esc(r.n)+'</span></div>'+
+    '<a class="footer-line" href="'+esc(u)+'" target="_blank" rel="noopener">Ver documento oficial &rarr;</a></div>';
 }
-function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+
+function exportCSV(){
+  if(!lisT.length){alert("No hay resultados para exportar.");return;}
+  var rows=[["expediente","titulo","partido","autor","fecha","comision","estatus","url"]];
+  lisT.forEach(function(r){rows.push([r.n,'"'+String(r.t).replace(/"/g,'""')+'"',r.p,r.a,r.f,r.c,r.s,r.u]);});
+  var csv=rows.map(function(r){return r.join(",")}).join("\n");
+  var b=new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="quorum_resultados.csv";a.click();
+}
 document.getElementById('q').addEventListener('input',src);
-src();
+init();
 </script>
 </body>
 </html>

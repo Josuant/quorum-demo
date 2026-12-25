@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quórum Research Agent — Demo</title><style>
+:root{--violet:#7c5cfc;--dark:#12121a;--card:#1c1c28;--muted:#a0a0b5;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--dark);color:#eaeaf2;line-height:1.5;}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 24px;}
+.hero{text-align:center;margin-bottom:40px;}
+.hero h1{font-size:2.4rem;font-weight:800;}
+.hero h1 span{color:var(--violet);}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:700px;margin:16px auto;}
+.badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px 0;}
+.big-badge{background:var(--card);border:1px solid #2a2a3a;border-radius:10px;padding:14px 22px;font-weight:700;}
+.big-badge b{color:var(--violet);font-size:1.4rem;display:block;}
+section{margin:36px 0;}
+section h3{font-size:1.25rem;color:#fff;margin-bottom:16px;border-left:4px solid var(--violet);padding-left:12px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;}
+.card{background:var(--card);border:1px solid #2a2a3a;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;}
+.card-top{display:flex;justify-content:space-between;align-items:center;}
+.badge{background:var(--violet);color:#fff;padding:3px 10px;border-radius:20px;font-size:.75rem;font-weight:700;}
+.date{color:var(--muted);font-size:.8rem;}
+.title{font-weight:600;font-size:.98rem;line-height:1.3;}
+.meta{color:var(--muted);font-size:.82rem;}
+.desc{color:#cfcfdd;font-size:.85rem;}
+.footer-line{color:var(--violet);font-size:.8rem;margin-top:auto;text-decoration:none;font-weight:600;}
+.footer{text-align:center;color:var(--muted);font-size:.85rem;margin-top:40px;border-top:1px solid #2a2a3a;padding-top:20px;}
+a{color:var(--violet);}
+</style></head><body><div class="wrap">
+<div class="hero">
+<h1>Quórum <span>Research Agent</span></h1>
+<p>Un agente que investiga la actividad parlamentaria de México. Escribe en lenguaje natural y recibe, en segundos, las iniciativas con autor, partido, comisión, estatus y fuente verificable &mdash; de las <b>7,157</b> de la LXVI Legislatura.</p>
+<div class="badges">
+<div class="big-badge"><b>7,157</b>Iniciativas SITL</div>
+<div class="big-badge"><b>500+131</b>Legisladores</div>
+<div class="big-badge"><b>Multi-partido</b>por tema</div>
+<div class="big-badge"><b>4 seg</b>por consulta</div>
+</div></div>
+
+    <section>
+      <h3>&#128269; &ldquo;Ley contra el feminicidio&rdquo;</h3>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top"><span class="badge">MORENA</span>
+            <span class="date">2025-12-10</span></div>
+          <div class="title">Proyecto de decreto que expide la Ley General para Prevenir y Sancionar los Delitos en Materia de Feminicidio Reglamentaria del artículo 73 fracción XXI de la Constitución Política de los Estados Unidos Mexicanos</div>
+          <div class="meta">Flores Bustamante Juan Ángel &middot; Justicia &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 10-Diciembre-2025 Unidas Justicia Igualdad de Género Con Opinión de Presupuesto y Cuenta Pública | Crear un ordenamiento que tenga por objeto prevenir, investigar, sancionar y erradicar el delito de feminicidio, as...</div>
+          <a class="footer-line" href="https://gaceta.diputados.gob.mx/PDF/66/2025/dic/20251209-II-1-1.pdf#page=81" target="_blank">Iniciativa 506 &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="badge">PAN</span>
+            <span class="date">2026-07-22</span></div>
+          <div class="title">Proyecto de decreto por el que se expide la Ley General para Prevenir, Investigar, Sancionar y Reparar el Feminicidio.</div>
+          <div class="meta">Márquez Alcalá Laura Cristina &middot; Igualdad de Género &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 22-Julio-2026 Unidas Igualdad de Género Justicia Con Opinión de Presupuesto y Cuenta Pública | Expedir un nuevo ordenamiento con el objeto de establecer un marco jurídico nacional para la prevención, investigación,...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/2CP2/0721-2CP2-26.pdf" target="_blank">Iniciativa 1142 &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="badge">PRI</span>
+            <span class="date">2026-04-28</span></div>
+          <div class="title">Proyecto de decreto que expide la Ley General para Prevenir, Investigar, Sancionar y Reparar el Delito de Feminicidio</div>
+          <div class="meta">Moreira Valdez Rubén Ignacio &middot; Justicia &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 28-Abril-2026 Unidas Justicia Igualdad de Género Con Opinión de Presupuesto y Cuenta Pública | Crear un ordenamiento que tenga por objeto regular el tipo penal homologado de feminicidio, sus sanciones y agravantes,...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/2PO2/1950-2PO2-26.pdf" target="_blank">Iniciativa 676 &rarr;</a>
+        </div></div>
+    </section>
+    <section>
+      <h3>&#128269; &ldquo;Reforma a bebidas azucaradas (IEPS)&rdquo;</h3>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top"><span class="badge">MORENA</span>
+            <span class="date">2026-03-25</span></div>
+          <div class="title">Proyecto de decreto que adiciona un numeral 4 a la fracción I, inciso A) del artículo 2o. y reforma la fracción XX del artículo 19 de la Ley del Impuesto Especial sobre Producción y Servicios, en materia de reducción al IEPS en bebidas alcohólicas ancestrales</div>
+          <div class="meta">Armendáriz Guerra Carmen Patricia &middot; Hacienda y Crédito Público &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 25-Marzo-2026 Hacienda y Crédito Público | Establecer una tasa de 26.5% para las Bebidas alcohólicas ancestrales elaboradas mediante técnicas ancestrales, transmitidas de generación a generación, cuya técnica, herr...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/2PO2/1337-2PO2-26.pdf" target="_blank">Iniciativa 248 &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="badge">MC</span>
+            <span class="date">2025-10-14</span></div>
+          <div class="title">Proyecto de decreto que reforma el artículo 2o. de la Ley del Impuesto Especial sobre Producción y Servicios, en materia de establecer un impuesto especial único a bebidas alcohólicas</div>
+          <div class="meta">Salas Rodríguez Claudia Gabriela &middot; Hacienda y Crédito Público &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 14-Octubre-2025 Hacienda y Crédito Público | Establecer las cuotas de Bebidas con contenido alcohólico y cerveza que serán de 1.37 pesos por cada grado G.L. por litro y por los primeros 80 mil litros del año y se p...</div>
+          <a class="footer-line" href="https://gaceta.diputados.gob.mx/Gaceta/66/2025/oct/20251014-II-6.html#Iniciativa3" target="_blank">Iniciativa 283 &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="badge">Senadores</span>
+            <span class="date">2024-09-24</span></div>
+          <div class="title">Proyecto de decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto Especial sobre Producción y Servicios.</div>
+          <div class="meta">Campuzano González Gina Gerardina &middot; Hacienda y Crédito Público &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 24-Septiembre-2024 Hacienda y Crédito Público | Propone homologar la tributación que se paga por la producción de bebidas con contenido alcohólico de la siguiente manera: las bebidas alcohólicas y la cerveza pagará...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/1PO1/0003-1PO1-24.pdf" target="_blank">Iniciativa 1 &rarr;</a>
+        </div></div>
+    </section>
+    <section>
+      <h3>&#128269; &ldquo;Salud mental en las escuelas&rdquo;</h3>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top"><span class="badge">PT</span>
+            <span class="date">2026-04-22</span></div>
+          <div class="title">Proyecto de decreto que reforma los artículos 18 y 30 de la Ley General de Educación, para la incorporación de la salud mental en la formación de las mexicanas y mexicanos dentro del sistema educativo nacional</div>
+          <div class="meta">Vázquez González Pedro &middot; Educación &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 22-Abril-2026 Educación | Considerar en los contenidos de planes y programas del Sistema Educativo Nacional, los conocimientos sobre la salud mental, para un bienestar emocional, psicológico y social en los educand...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/2PO2/1758-2PO2-26.pdf" target="_blank">Iniciativa 390 &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="badge">MORENA</span>
+            <span class="date">2026-02-02</span></div>
+          <div class="title">Proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Educación y de la Ley General de Salud, en materia de atención a la salud mental en los planteles educativos.</div>
+          <div class="meta">Domínguez Serna Yoloczin Lizbeth &middot; Educación &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 2-Febrero-2026 Unidas Educación Salud | Establecer que la educación deberá fomentar el bienestar integral del educando, incluyendo su salud mental y emocional. Incluir que las autoridades educativas, deberán garant...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/2PO2/0289-2PO2-26.pdf" target="_blank">Iniciativa 2 &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="badge">MORENA</span>
+            <span class="date">2026-03-23</span></div>
+          <div class="title">Proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Educación y de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de educación socioemocional y salud mental preventiva</div>
+          <div class="meta">Morales Rubio María Guadalupe &middot; Educación &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 23-Marzo-2026 Unidas Educación Derechos de la Niñez y Adolescencia | Incluir a la salud mental preventiva como parte de una educación integral, orientadas al fortalecimiento de la regulación emocional, la resilienc...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/2PO2/1240-2PO2-26.pdf" target="_blank">Iniciativa 234 &rarr;</a>
+        </div></div>
+    </section>
+    <section>
+      <h3>&#128269; &ldquo;Agua y medio ambiente&rdquo;</h3>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top"><span class="badge">PVEM</span>
+            <span class="date">2025-10-29</span></div>
+          <div class="title">Proyecto de decreto que reforma y adiciona el artículo 22 de la Ley de Aguas Nacionales, para garantizar que cuando se trate de comunidades que habiten en zonas colindantes a presas, ríos, manantiales, lagos, cuencas o cualquier otro cuerpo de agua nacional, la autoridad garantizará el derecho al acceso efectivo del recurso hídrico.</div>
+          <div class="meta">Marin Rangel Ivan &middot; Recursos Hidráulicos, Agua Potable y Saneamiento &middot; <b>Aprobada</b></div>
+          <div class="desc">Fecha de presentación: 29-Octubre-2025 Recursos Hidráulicos, Agua Potable y Saneamiento | Garantizar el derecho al acceso efectivo del recurso hídrico para dichos habitantes, primordialmente su suministro al de otros usuarios, cuando se ...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/1PO2/0829-1PO2-25.pdf" target="_blank">Iniciativa 362 &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="badge">PAN</span>
+            <span class="date">2026-07-15</span></div>
+          <div class="title">Proyecto de decreto por el que se adiciona un párrafo al Artículo 1, se adiciona la fracción LXVII al Artículo 3, se adiciona una sección sexta denominada “De las Restricciones para el Otorgamiento en Zonas de Alto Estrés Hídrico” al Capítulo III Bis del Título Cuarto con el Artículo 29 Bis 7 y se adiciona la fracción XXV al Artículo 11 de la Ley de Aguas Nacionales.</div>
+          <div class="meta">Chimal García Fidel Daniel &middot; Recursos Hidráulicos, Agua Potable y Saneamiento &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 15-Julio-2026 Recursos Hidráulicos, Agua Potable y Saneamiento | Reconocer el derecho humano al agua conforme al artículo 4º Constitucional, priorizando este derecho en las Zonas de Alto Estrés Hídrico, aplicando r...</div>
+          <a class="footer-line" href="https://sitl.diputados.gob.mx/LXVI_leg/cuadros_comparativos/2CP2/0656-2CP2-26.pdf" target="_blank">Iniciativa 1120 &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="badge">MC</span>
+            <span class="date">2026-04-29</span></div>
+          <div class="title">Proyecto de decreto que reforma diversas disposiciones de la Ley de Aguas Nacionales, en materia de federalismo e impacto ambiental hídrico</div>
+          <div class="meta">Luna Vázquez Hugo Manuel &middot; Recursos Hidráulicos, Agua Potable y Saneamiento &middot; <b>Pendiente</b></div>
+          <div class="desc">Fecha de presentación: 29-Abril-2026 Recursos Hidráulicos, Agua Potable y Saneamiento | Incluir a los titulares de los Poderes Ejecutivos de al menos tres entidades federativas o su representante, en el análisis y autorización del Comité...</div>
+          <a class="footer-line" href="https://gaceta.diputados.gob.mx/Gaceta/66/2026/abr/20260428-II-6.html#Iniciativa6" target="_blank">Iniciativa 641 &rarr;</a>
+        </div></div>
+    </section><div class="footer">
+Demo generada con datos reales del SITL (2024&ndash;2026) por el agente de investigación de Quórum. Cada resultado enlaza a la URL oficial para verificar. &mdash; Contacto: [tu correo] &middot; datos verificables, nada inventado.
+</div></div></body></html>

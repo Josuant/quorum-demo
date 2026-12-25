@@ -1,0 +1,19 @@
+PARA: alvarez.nava.antonio@gmail.com
+DE: Antonio Alvarez
+ASUNTO: Quórum Research Agent — prueba de envío
+
+Este es un correo de prueba.
+
+Hola,
+
+construí un agente de investigación parlamentaria que rastrea las 7,157
+iniciativas de la LXVI Legislatura (México) y responde en segundos con
+autor, partido, comisión, estatus y fuente verificable.
+
+Si esto te llega, el envío funciona. Quand demo: demo_quorum.html (página
+con 4 investigaciones reales: Ley de Feminicidio, IEPS bebidas, salud
+mental en escuelas, agua).
+
+Saludos,
+Antonio Alvarez
+alvarez.nava.antonio@gmail.com
